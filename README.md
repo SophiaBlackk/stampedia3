@@ -21,12 +21,50 @@
 
 ## 🗂️ Repository Structure
 
-```text
-stampedia3/
-├── index.html                    # Main self-contained interactive web application
-├── assets/                       # Scrapbook textures, washi tape graphics, and visual references
-├── data/                         # Cleaned and standardized JSON philatelic dataset
-├── scripts/
-│   ├── batch_fetch_stamps.py     # API data collection script (Colnect philatelic records)
-│   └── cleanstamps.py            # Data cleaning, currency normalization, and theme classification
-└── README.md                     # Project documentation and team contributions
+    stampedia3/
+    ├── index.html                    # Main self-contained interactive web application
+    ├── assets/                       # Scrapbook textures, washi tape graphics, and visual references
+    ├── data/                         # Cleaned and standardized JSON philatelic dataset
+    ├── scripts/
+    │   ├── batch_fetch_stamps.py     # API data collection script (Colnect philatelic records)
+    │   └── cleanstamps.py            # Data cleaning, currency normalization, and theme classification
+    └── README.md                     # Project documentation and team contributions
+
+---
+
+## 🛠️ Tech Stack
+
+* **Frontend & Layout:** HTML5, CSS3 (3D Perspective, Clip-path, Custom Paper Textures), Tailwind CSS (CDN)
+* **Interactivity & Graphics:** Vanilla JavaScript (ES6+), Dynamic SVG Data Visualizations, HTML5 Canvas API, `requestAnimationFrame()`, Pointer Events
+* **Typography:** Google Fonts (`Mynerve`, `Architects Daughter`, `Plus Jakarta Sans`)
+* **Data & Persistence:** Python (`batch_fetch_stamps.py`, `cleanstamps.py`), JSON, Supabase JS Client & `localStorage`
+
+---
+
+## 👥 Team Contributions
+
+* **Joy — Data Collection & Quantitative Visualization**
+  * Sourced and cleaned raw philatelic records via Python scripts (`batch_fetch_stamps.py`, `cleanstamps.py`), standardizing issuing regions, dates, thematic classifications, and approximate HKD face-value conversions.
+  * Designed and iterated the multi-chart analytical dashboard (KPI cards, stacked trends, donut breakdown, regional heatmap, denomination dot plot, and timeline).
+* **Ci (Sophia) — Visual Literacy & Editorial Book Architecture**
+  * Authored and structured the *How to Read a Stamp* educational primer (5 anatomical components and 15 connoisseurship dimensions) and designed the *Interactive Optical Loupe* observation system.
+  * Architected the double-page book metaphor, vellum index tabs, CSS 3D page-flipping mechanics, and responsive single-column mobile reading adaptation.
+* **Clayah — Immersive 3D Space & Art Direction**
+  * Engineered the spherical 3D coordinate projection homepage (`#orbHome`) with dynamic tile reuse for smooth spatial browsing.
+  * Led overall art direction, vintage scrapbook materiality (washi tape, perforated stamp frames, deckled paper edges), and the three-tier typographic & color system.
+
+---
+
+## 🚀 How to Run Locally
+
+1. Clone or download this repository:
+
+       git clone https://github.com/SophiaBlackk/stampedia3.git
+
+2. Open `index.html` directly in any modern web browser (Chrome, Safari, Edge, or Firefox), or serve the folder via a local HTTP server (e.g., VS Code Live Server or `python3 -m http.server`).
+
+---
+
+## 🤖 Generative AI Disclosure
+
+In accordance with course guidelines on Generative AI, AI assistants (ChatGPT, Gemini, and Grok) were used as collaborative tools for brainstorming narrative structure, drafting educational copy, and debugging JavaScript/CSS interactions. All visual direction, SVG teaching specimens, color palettes, dataset curation, and final layout refinements were manually designed, edited, and verified by the team.
